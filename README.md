@@ -53,7 +53,7 @@ UnitSwap runs 100% locally in your browser with **no external CDNs, no analytics
 3. Enable **Developer mode** (top-right toggle).
 4. Click **Load unpacked** and select the project root directory containing `manifest.json`.
 
-<!-- Once live on the Chrome Web Store, add your link here:
+<!-- Once live on the Chrome Web Store, I will add link here:
 ## Chrome Web Store
 [Install UnitSwap from the Chrome Web Store](https://chromewebstore.google.com/...)
 -->
