@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UnitSwap</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="badge-icon"><img src="icons/icon48.png" alt="UnitSwap"></span>
+      <span>UnitSwap</span>
+    </div>
+    <span class="sub-tag">Inline + Toolbar</span>
+  </header>
+
+  <!-- SECTION 1: INLINE WEBPAGE CONVERTER -->
+  <section class="card">
+    <div class="sec-title">Convert Current Webpage</div>
+    <div class="row">
+      <div class="field">
+        <label>Target System</label>
+        <select id="pageDir">
+          <option value="imperial">To Imperial (°F, PSI, ft, lb)</option>
+          <option value="metric">To Metric (°C, kPa, m, kg)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Display Mode</label>
+        <select id="pageMode">
+          <option value="replace">Replace Inline</option>
+          <option value="annotate">Annotate (Keep Orig)</option>
+        </select>
+      </div>
+    </div>
+    <div class="btn-row">
+      <button id="btnConvert" class="btn primary">Convert Page</button>
+      <button id="btnRestore" class="btn secondary">Restore</button>
+    </div>
+    <div id="pageStatus" class="status-msg">Ready on active tab</div>
+  </section>
+
+  <!-- SECTION 2: QUICK CONVERSION TOOLBAR -->
+  <section class="card">
+    <div class="sec-title">Quick Converter Toolbar</div>
+    <div class="row">
+      <div class="field">
+        <label>Category</label>
+        <select id="catSelect">
+          <option value="temp">Temperature</option>
+          <option value="pressure">Pressure</option>
+          <option value="length">Length</option>
+          <option value="mass">Mass / Weight</option>
+          <option value="volume">Volume</option>
+          <option value="power">Power</option>
+          <option value="speed">Speed</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="conv-grid">
+      <div class="conv-col">
+        <input id="valA" type="number" step="any" value="25">
+        <select id="unitA"></select>
+      </div>
+      <button id="btnSwap" class="swap-btn" title="Swap units">⇄</button>
+      <div class="conv-col">
+        <input id="valB" type="number" step="any" value="77">
+        <select id="unitB"></select>
+      </div>
+    </div>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

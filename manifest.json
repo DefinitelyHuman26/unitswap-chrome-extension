@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "UnitSwap — Inline Page Unit Converter & Toolbar",
+  "version": "1.2.0",
+  "description": "Translate Metric & Imperial units inline on any webpage (including tables and links), plus an instant unit conversion toolbar.",
+  "permissions": ["activeTab", "scripting"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "UnitSwap Converter",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
